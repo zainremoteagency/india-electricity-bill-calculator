@@ -14,6 +14,6 @@ Premium SEO India Electricity Bill Calculator (₹ INR) with state/DISCOM slab p
 - Editable slab rates, sanctioned load, billing days, fixed charge, electricity duty, fuel surcharge and subsidy
 - Slab-wise breakdown, effective ₹/unit, daily cost, 100/300/500-unit examples, saving tips, copy/share/print
 - SEO title/meta, canonical, Open Graph, WebApplication + FAQ schema, `robots.txt`, `sitemap.xml`
-- Empty Adsterra placeholder slots: top leaderboard, sidebar, in-content and footer (paste Adsterra code at the marked comments in `index.html`)
+- Live 300x250 ad code in existing slots, premium gold/navy logo/favicon, Cloudflare auto-deploy connected
 
 > Estimates only. Tariffs vary by state, DISCOM, category and billing cycle; verify with your official bill.
